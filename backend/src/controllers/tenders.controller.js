@@ -51,7 +51,7 @@ const getTenders = async (req, res) => {
         match_relevency AS value
       FROM gem_tenders
       ${where}
-      ORDER BY match_relevency ${order}
+      ORDER BY main_relevency_score DESC
       LIMIT ? OFFSET ?
     `;
 
